@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Datang di Maintenance Pipa Cibitung</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #eef2f3; margin: 0; padding: 20px; color: #333; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 25px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; border-bottom: 3px solid #007bff; padding-bottom: 10px; text-align: center; }
+        .btn-group { margin: 20px 0; text-align: center; }
+        button { background: #007bff; color: white; border: none; padding: 12px 25px; margin: 5px; border-radius: 8px; cursor: pointer; font-weight: bold; transition: 0.3s; }
+        button:hover { background: #0056b3; transform: translateY(-2px); }
+        .hidden { display: none; }
+        
+        .apd-item { display: flex; align-items: flex-start; background: #fafafa; border: 1px solid #ddd; border-radius: 10px; margin-bottom: 15px; padding: 15px; text-align: left; transition: 0.2s; }
+        .apd-item:hover { border-color: #007bff; background: #f0f7ff; }
+        .apd-item img { width: 120px; height: 120px; object-fit: cover; border-radius: 8px; margin-right: 20px; border: 1px solid #ccc; background: white; }
+        .apd-info h4 { margin: 0 0 5px 0; color: #d35400; font-size: 1.2em; }
+        .apd-info p { margin: 0; font-size: 0.95em; line-height: 1.5; }
+        hr { border: 0; height: 1px; background: #ddd; margin: 20px 0; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Maintenance Pipa Cibitung</h1>
+    <p style="text-align: center;">Silakan pilih jenis pekerjaan anda untuk melihat daftar APD wajib:</p>
+
+    <div class="btn-group">
+        <button onclick="tampilkan('fabrikasi')">1. Pekerjaan Fabrikasi</button>
+        <button onclick="tampilkan('preventive')">2. Preventive Maintenance</button>
+    </div>
+
+    <hr>
+
+    <div id="fabrikasi" class="hidden">
+        <h3 style="color: #007bff;">Daftar APD: Fabrikasi</h3>
+        
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/9oclfb.jpeg" alt="Topeng Las">
+            <div class="apd-info">
+                <h4>Kacamata/Topeng Las</h4>
+                <p><b>Definisi:</b> Pelindung wajah khusus dengan filter cahaya gelap.<br>
+                   <b>Fungsi:</b> Melindungi mata dari radiasi sinar ultraviolet, inframerah, dan percikan api saat proses pengelasan.</p>
+            </div>
+        </div>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/3d0ijz.jpeg" alt="Kacamata Gerinda">
+            <div class="apd-info">
+                <h4>Kacamata Safety (Gerinda)</h4>
+                <p><b>Definisi:</b> Kacamata tahan benturan (polycarbonate).<br>
+                   <b>Fungsi:</b> Melindungi mata dari serpihan logam atau debu yang beterbangan saat proses menggerinda pipa.</p>
+            </div>
+        </div>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/jbv27o.jpeg" alt="APAR">
+            <div class="apd-info">
+                <h4>APAR (Alat Pemadam Api Ringan)</h4>
+                <p><b>Definisi:</b> Alat proteksi kebakaran aktif portable.<br>
+                   <b>Fungsi:</b> Sebagai langkah pertama memadamkan api jika terjadi percikan panas yang membakar material di area fabrikasi.</p>
+            </div>
+        </div>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/65dldx.jpeg" alt="Pelindung Telinga">
+            <div class="apd-info">
+                <h4>Pelindung Telinga (Earplug/Earmuff)</h4>
+                <p><b>Definisi:</b> Alat penyumbat atau penutup lubang telinga.<br>
+                   <b>Fungsi:</b> Menurunkan tingkat kebisingan dari suara mesin gerinda atau benturan pipa agar tidak merusak pendengaran.</p>
+            </div>
+        </div>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/r2bv10.jpeg" alt="Sarung Tangan Kulit">
+            <div class="apd-info">
+                <h4>Sarung Tangan Kulit</h4>
+                <p><b>Definisi:</b> Pelindung tangan berbahan kulit tebal atau serat tahan panas.<br>
+                   <b>Fungsi:</b> Melindungi tangan dari panas las, gesekan material tajam, dan bahaya terjepit.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="preventive" class="hidden">
+        <h3 style="color: #007bff;">Daftar APD: Preventive Maintenance</h3>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/wd9v18.jpeg" alt="Helm Kerja">
+            <div class="apd-info">
+                <h4>Helm Kerja (Safety Helmet)</h4>
+                <p><b>Definisi:</b> Pelindung kepala berbahan plastik keras (HDPE).<br>
+                   <b>Fungsi:</b> Melindungi kepala dari benturan pipa, benda jatuh dari ketinggian, atau risiko terpentok saat inspeksi jalur pipa.</p>
+            </div>
+        </div>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/3d0ijz.jpeg" alt="Kacamata Clear">
+            <div class="apd-info">
+                <h4>Kacamata Safety Clear</h4>
+                <p><b>Definisi:</b> Kacamata pelindung bening dengan perlindungan samping.<br>
+                   <b>Fungsi:</b> Melindungi mata dari debu lingkungan dan partikel asing saat melakukan pengecekan rutin.</p>
+            </div>
+        </div>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/65dldx.jpeg" alt="Pelindung Telinga">
+            <div class="apd-info">
+                <h4>Pelindung Telinga</h4>
+                <p><b>Definisi:</b> Alat pelindung pendengaran standar.<br>
+                   <b>Fungsi:</b> Digunakan di area pompa atau jalur pipa dengan tekanan tinggi yang menghasilkan bunyi bising terus-menerus.</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function tampilkan(pilihan) {
+        // Sembunyikan semua konten terlebih dahulu
+        document.getElementById('fabrikasi').classList.add('hidden');
+        document.getElementById('preventive').classList.add('hidden');
+        
+        // Tampilkan konten yang dipilih
+        document.getElementById(pilihan).classList.remove('hidden');
+    }
+</script>
+
+</body>
+</html>
