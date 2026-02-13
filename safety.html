@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Datang di Maintenance Pipa Cibitung</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Mengubah background menjadi gradasi hijau yang modern */
+            background: linear-gradient(135deg, #d4fc79 0%, #96e6a1 100%);
+            margin: 0; 
+            padding: 20px; 
+            color: #333;
+            min-height: 100vh;
+        }
+        .container { 
+            max-width: 800px;
+            margin: auto; 
+            background: rgba(255, 255, 255, 0.95); 
+            padding: 25px; 
+            border-radius: 15px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+        h1 { 
+            color: #1b5e20; 
+            border-bottom: 3px solid #4caf50; 
+            padding-bottom: 10px; 
+            text-align: center;
+        }
+        .btn-group { 
+            margin: 20px 0; 
+            text-align: center;
+        }
+        button { 
+            background: #2e7d32; 
+            color: white; 
+            border: none; 
+            padding: 12px 25px;
+            margin: 5px; 
+            border-radius: 8px; 
+            cursor: pointer; 
+            font-weight: bold; 
+            transition: 0.3s;
+        }
+        button:hover { 
+            background: #1b5e20; 
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .hidden { 
+            display: none;
+        }
+        .apd-item { 
+            display: flex;
+            align-items: flex-start; 
+            background: #ffffff; 
+            border: 1px solid #e0e0e0; 
+            border-radius: 10px; 
+            margin-bottom: 15px; 
+            padding: 15px; 
+            text-align: left; 
+            transition: 0.3s;
+        }
+        .apd-item:hover { 
+            border-color: #4caf50; 
+            background: #f1f8e9;
+            transform: scale(1.01);
+        }
+        .apd-item img { 
+            width: 120px; 
+            height: 120px; 
+            object-fit: cover; 
+            border-radius: 8px;
+            margin-right: 20px; 
+            border: 1px solid #ccc; 
+            background: white; 
+        }
+        .apd-info h4 { 
+            margin: 0 0 5px 0;
+            color: #2e7d32; 
+            font-size: 1.2em;
+        }
+        .apd-info p { 
+            margin: 0; 
+            font-size: 0.95em;
+            line-height: 1.5;
+        }
+        hr { 
+            border: 0; 
+            height: 1px; 
+            background: #c8e6c9;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Maintenance Pipa Cibitung</h1>
+    <p style="text-align: center;">Silakan pilih jenis pekerjaan anda untuk melihat daftar APD wajib:</p>
+
+    <div class="btn-group">
+        <button onclick="tampilkan('fabrikasi')">1. Pekerjaan Fabrikasi</button>
+        <button onclick="tampilkan('preventive')">2. Preventive Maintenance</button>
+    </div>
+
+    <hr>
+
+    <div id="fabrikasi" class="hidden">
+        <h3 style="color: #2e7d32;">Daftar APD: Fabrikasi</h3>
+        
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/9oclfb.jpeg" alt="Topeng Las">
+            <div class="apd-info">
+                <h4>Kacamata/Topeng Las</h4>
+                [span_1](start_span)<p><b>Definisi:</b> Pelindung wajah khusus dengan filter cahaya gelap.[span_1](end_span)<br>
+                [span_2](start_span)<b>Fungsi:</b> Melindungi mata dari radiasi sinar ultraviolet, inframerah, dan percikan api saat proses pengelasan.[span_2](end_span)</p>
+            </div>
+        </div>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/3d0ijz.jpeg" alt="Kacamata Gerinda">
+            <div class="apd-info">
+                <h4>Kacamata Safety (Gerinda)</h4>
+                [span_3](start_span)<p><b>Definisi:</b> Kacamata tahan benturan (polycarbonate).[span_3](end_span)<br>
+                [span_4](start_span)<b>Fungsi:</b> Melindungi mata dari serpihan logam atau debu yang beterbangan saat proses menggerinda pipa.[span_4](end_span)</p>
+            </div>
+        </div>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/jbv27o.jpeg" alt="APAR">
+            <div class="apd-info">
+                <h4>APAR (Alat Pemadam Api Ringan)</h4>
+                [span_5](start_span)<p><b>Definisi:</b> Alat proteksi kebakaran aktif portable.[span_5](end_span)<br>
+                [span_6](start_span)<b>Fungsi:</b> Sebagai langkah pertama memadamkan api jika terjadi percikan panas yang membakar material di area fabrikasi.[span_6](end_span)</p>
+            </div>
+        </div>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/65dldx.jpeg" alt="Pelindung Telinga">
+            <div class="apd-info">
+                <h4>Pelindung Telinga (Earplug/Earmuff)</h4>
+                [span_7](start_span)<p><b>Definisi:</b> Alat penyumbat atau penutup lubang telinga.[span_7](end_span)<br>
+                [span_8](start_span)<b>Fungsi:</b> Menurunkan tingkat kebisingan dari suara mesin gerinda atau benturan pipa agar tidak merusak pendengaran.[span_8](end_span)</p>
+            </div>
+        </div>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/r2bv10.jpeg" alt="Sarung Tangan Kulit">
+            <div class="apd-info">
+                <h4>Sarung Tangan Kulit</h4>
+                [span_9](start_span)<p><b>Definisi:</b> Pelindung tangan berbahan kulit tebal atau serat tahan panas.[span_9](end_span)<br>
+                [span_10](start_span)<b>Fungsi:</b> Melindungi tangan dari panas las, gesekan material tajam, dan bahaya terjepit.[span_10](end_span)</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="preventive" class="hidden">
+        <h3 style="color: #2e7d32;">Daftar APD: Preventive Maintenance</h3>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/wd9v18.jpeg" alt="Helm Kerja">
+            <div class="apd-info">
+                <h4>Helm Kerja (Safety Helmet)</h4>
+                [span_11](start_span)<p><b>Definisi:</b> Pelindung kepala berbahan plastik keras (HDPE).[span_11](end_span)<br>
+                [span_12](start_span)<b>Fungsi:</b> Melindungi kepala dari benturan pipa, benda jatuh dari ketinggian, atau risiko terpentok saat inspeksi jalur pipa.[span_12](end_span)</p>
+            </div>
+        </div>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/3d0ijz.jpeg" alt="Kacamata Clear">
+            <div class="apd-info">
+                <h4>Kacamata Safety Clear</h4>
+                [span_13](start_span)<p><b>Definisi:</b> Kacamata pelindung bening dengan perlindungan samping.[span_13](end_span)<br>
+                [span_14](start_span)<b>Fungsi:</b> Melindungi mata dari debu lingkungan dan partikel asing saat melakukan pengecekan rutin.[span_14](end_span)</p>
+            </div>
+        </div>
+
+        <div class="apd-item">
+            <img src="https://files.catbox.moe/65dldx.jpeg" alt="Pelindung Telinga">
+            <div class="apd-info">
+                <h4>Pelindung Telinga</h4>
+                [span_15](start_span)<p><b>Definisi:</b> Alat pelindung pendengaran standar.[span_15](end_span)<br>
+                [span_16](start_span)<b>Fungsi:</b> Digunakan di area pompa atau jalur pipa dengan tekanan tinggi yang menghasilkan bunyi bising terus-menerus.[span_16](end_span)</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function tampilkan(pilihan) {
+        [span_17](start_span)document.getElementById('fabrikasi').classList.add('hidden');[span_17](end_span)
+        [span_18](start_span)document.getElementById('preventive').classList.add('hidden');[span_18](end_span)
+        [span_19](start_span)document.getElementById(pilihan).classList.remove('hidden');[span_19](end_span)
+    }
+</script>
+
+</body>
+</html>
